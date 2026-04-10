@@ -1,0 +1,23 @@
+Model: RF_multi  |  2026-04-09 21:49:07
+============================================================
+                            precision    recall  f1-score   support
+
+                    BENIGN       1.00      0.99      0.99    419297
+                       BOT       0.18      1.00      0.31       391
+                      DDOS       1.00      1.00      1.00     25603
+             DOS GOLDENEYE       0.99      0.97      0.98      2057
+                  DOS HULK       0.94      1.00      0.97     34570
+          DOS SLOWHTTPTEST       0.99      0.99      0.99      1046
+             DOS SLOWLORIS       1.00      1.00      1.00      1077
+               FTP-PATATOR       0.99      1.00      0.99      1187
+                HEARTBLEED       1.00      1.00      1.00         2
+              INFILTRATION       1.00      0.86      0.92         7
+                  PORTSCAN       0.99      1.00      0.99     18164
+               SSH-PATATOR       1.00      1.00      1.00       644
+  WEB ATTACK � BRUTE FORCE       0.27      0.45      0.34       294
+WEB ATTACK � SQL INJECTION       0.60      0.75      0.67         4
+          WEB ATTACK � XSS       0.12      0.82      0.21       130
+
+                  accuracy                           0.99    504473
+                 macro avg       0.80      0.92      0.82    504473
+              weighted avg       0.99      0.99      0.99    504473

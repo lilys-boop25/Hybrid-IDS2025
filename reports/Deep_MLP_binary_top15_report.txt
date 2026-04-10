@@ -1,0 +1,10 @@
+Model: Deep_MLP_binary  |  2026-04-09 22:21:36
+============================================================
+              precision    recall  f1-score   support
+
+      BENIGN       1.00      0.99      0.99    419297
+      ATTACK       0.95      0.99      0.97     85176
+
+    accuracy                           0.99    504473
+   macro avg       0.97      0.99      0.98    504473
+weighted avg       0.99      0.99      0.99    504473

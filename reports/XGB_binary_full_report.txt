@@ -1,0 +1,10 @@
+Model: XGB_binary  |  2026-04-09 19:45:08
+============================================================
+              precision    recall  f1-score   support
+
+      BENIGN       1.00      1.00      1.00    419297
+      ATTACK       1.00      1.00      1.00     85176
+
+    accuracy                           1.00    504473
+   macro avg       1.00      1.00      1.00    504473
+weighted avg       1.00      1.00      1.00    504473

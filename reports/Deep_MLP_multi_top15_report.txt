@@ -1,0 +1,23 @@
+Model: Deep_MLP_multi  |  2026-04-09 23:16:03
+============================================================
+                            precision    recall  f1-score   support
+
+                    BENIGN       0.99      1.00      1.00    419297
+                       BOT       0.98      0.39      0.56       391
+                      DDOS       1.00      1.00      1.00     25603
+             DOS GOLDENEYE       0.97      0.95      0.96      2057
+                  DOS HULK       1.00      0.96      0.98     34570
+          DOS SLOWHTTPTEST       0.95      0.97      0.96      1046
+             DOS SLOWLORIS       0.95      0.70      0.81      1077
+               FTP-PATATOR       0.99      0.99      0.99      1187
+                HEARTBLEED       1.00      1.00      1.00         2
+              INFILTRATION       0.25      0.14      0.18         7
+                  PORTSCAN       0.98      1.00      0.99     18164
+               SSH-PATATOR       1.00      0.92      0.96       644
+  WEB ATTACK � BRUTE FORCE       0.58      0.15      0.24       294
+WEB ATTACK � SQL INJECTION       0.00      0.00      0.00         4
+          WEB ATTACK � XSS       1.00      0.01      0.02       130
+
+                  accuracy                           0.99    504473
+                 macro avg       0.84      0.68      0.71    504473
+              weighted avg       0.99      0.99      0.99    504473

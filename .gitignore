@@ -1,0 +1,17 @@
+# Bỏ qua dữ liệu thô và mô hình nặng
+*.csv
+*.zip
+*.h5
+*.keras
+*.md5
+# Bỏ qua luôn các thư mục chứa data 
+/datasets/
+/CSVs/
+# Bỏ qua các file mô hình Machine Learning
+*.pkl
+
+# Bỏ qua toàn bộ thư mục và file của máy ảo VirtualBox
+*.vdi
+*.sav
+/suricata-IDS-prj2/
+

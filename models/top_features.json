@@ -1,0 +1,80 @@
+{
+  "top_k": 15,
+  "features": [
+    {
+      "rank": 1,
+      "feature": "bwd_packet_length_mean",
+      "score": 0.7172514875289923
+    },
+    {
+      "rank": 2,
+      "feature": "destination_port",
+      "score": 0.5054944730363786
+    },
+    {
+      "rank": 3,
+      "feature": "act_data_pkt_fwd",
+      "score": 0.43541865918377487
+    },
+    {
+      "rank": 4,
+      "feature": "init_win_bytes_backward",
+      "score": 0.4035400999543194
+    },
+    {
+      "rank": 5,
+      "feature": "fwd_packet_length_max",
+      "score": 0.3681538319027555
+    },
+    {
+      "rank": 6,
+      "feature": "total_length_of_fwd_packets",
+      "score": 0.34921663183044627
+    },
+    {
+      "rank": 7,
+      "feature": "bwd_header_length",
+      "score": 0.31092306930324165
+    },
+    {
+      "rank": 8,
+      "feature": "idle_mean",
+      "score": 0.2875717457373959
+    },
+    {
+      "rank": 9,
+      "feature": "packet_length_variance",
+      "score": 0.2744160108290602
+    },
+    {
+      "rank": 10,
+      "feature": "bwd_packet_length_min",
+      "score": 0.26763077837915583
+    },
+    {
+      "rank": 11,
+      "feature": "bwd_packet_length_max",
+      "score": 0.2623846358180605
+    },
+    {
+      "rank": 12,
+      "feature": "packet_length_mean",
+      "score": 0.25863453155860966
+    },
+    {
+      "rank": 13,
+      "feature": "min_seg_size_forward",
+      "score": 0.24269090203321814
+    },
+    {
+      "rank": 14,
+      "feature": "bwd_packets_s",
+      "score": 0.22552149912084082
+    },
+    {
+      "rank": 15,
+      "feature": "max_packet_length",
+      "score": 0.21464987867551713
+    }
+  ]
+}
